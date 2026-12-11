@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wolf Luxury Vehicles (WolfLV) | Collector Cars and Bring a Trailer Consignment</title>
+<meta name="description" content="Wolf Luxury Vehicles, WolfLV on Bring a Trailer, buys, sells and consigns collector-grade automobiles for some of the largest private collections in America. Millions in vehicles sold on Bring a Trailer.">
+<link rel="canonical" href="https://wolfvehicles.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wolf Luxury Vehicles">
+<meta property="og:title" content="Wolf Luxury Vehicles (WolfLV on Bring a Trailer)">
+<meta property="og:description" content="Collector-grade automobiles, bought, sold and consigned. Full Bring a Trailer auction management from where your collection sits.">
+<meta property="og:url" content="https://wolfvehicles.com/">
+<meta property="og:image" content="https://wolfvehicles.com/images/hero.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoDealer","name":"Wolf Luxury Vehicles","alternateName":["WolfLV","Wolf Luxury Vehicles Inc","WLV"],"url":"https://wolfvehicles.com/","logo":"https://wolfvehicles.com/logo.svg","image":"https://wolfvehicles.com/images/hero.jpg","email":"wolfluxuryvehicles@gmail.com","foundingDate":"2013","description":"Licensed dealer buying, selling and consigning collector-grade automobiles, and an established Bring a Trailer seller (WolfLV).","sameAs":["https://bringatrailer.com/member/wolflv/"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,200..700&display=swap" rel="stylesheet">
+<style>
+/* ---------- Brand tokens (from the Manwell logo) ---------- */
+:root{
+  --ink:#101113;        /* logo background */
+  --panel:#18191C;
+  --gold:#C8A86D;       /* wolf mark */
+  --gold-deep:#8A7250;
+  --cream:#F1EDE4;      /* light lockup background */
+  --stone:#E4DED2;
+  --mute-d:#8F8C85;     /* secondary text on dark */
+  --mute-l:#6C675E;     /* secondary text on cream */
+  --rule-d:#2B2D31;
+  --rule-l:#D6CFC1;
+  --max:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;font-size:17px;line-height:1.6;font-variation-settings:"wdth" 100;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+h1,h2,h3{margin:0;line-height:1.08}
+/* Display type echoes the logo: extended, light, open tracking */
+.display{font-variation-settings:"wdth" 125;font-weight:250;letter-spacing:.06em;text-transform:uppercase}
+h2{font-size:clamp(28px,3.6vw,46px);font-variation-settings:"wdth" 125;font-weight:300;letter-spacing:.02em}
+h3{font-size:20px;font-weight:600;font-variation-settings:"wdth" 108}
+p{margin:0 0 1em;max-width:64ch}
+.btn{display:inline-flex;align-items:center;padding:15px 28px;border:1px solid var(--gold);background:var(--gold);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;letter-spacing:.02em;cursor:pointer;font-family:inherit;transition:background .15s,color .15s,border-color .15s}
+.btn:hover{background:transparent;color:var(--gold)}
+.btn.line{background:transparent;color:var(--cream);border-color:rgba(241,237,228,.45)}
+.btn.line:hover{border-color:var(--gold);color:var(--gold)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.btn.dark:hover{background:transparent;color:var(--ink)}
+
+/* ---------- Header ---------- */
+header.site{position:sticky;top:0;z-index:30;background:rgba(16,17,19,.96);backdrop-filter:blur(8px);color:var(--cream);border-bottom:1px solid var(--rule-d)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:76px}
+.lockup{display:flex;align-items:center;gap:16px;text-decoration:none}
+.lockup img{width:30px;height:auto}
+.lockup .sep{width:1px;height:34px;background:var(--gold-deep);opacity:.7}
+.lockup .wm{display:flex;flex-direction:column;line-height:1}
+.lockup .wm b{font-variation-settings:"wdth" 125;font-weight:300;font-size:22px;letter-spacing:.22em}
+.lockup .wm small{font-size:9.5px;letter-spacing:.38em;color:var(--gold);margin-top:6px;font-weight:500}
+nav.main{display:flex;gap:34px;align-items:center}
+nav.main a{text-decoration:none;font-size:14.5px;letter-spacing:.03em;color:#cfcbc2;padding:6px 0;border-bottom:1px solid transparent}
+nav.main a:hover{color:var(--cream)}
+nav.main a[aria-current="page"]{color:var(--cream);border-color:var(--gold)}
+nav.main a.btn{color:var(--ink);padding:10px 20px;border-bottom:1px solid var(--gold)}
+nav.main a.btn:hover{color:var(--gold)}
+.menu-toggle{display:none;background:none;border:1px solid rgba(241,237,228,.45);color:var(--cream);padding:8px 14px;font:inherit;font-size:14px;cursor:pointer}
+
+.view{display:none}.view.active{display:block}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--ink);color:var(--cream)}
+.hero-photo{position:relative;height:min(78vh,780px);min-height:420px;background:url("images/hero.jpg") center 58%/cover no-repeat}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,17,19,.35) 0%,rgba(16,17,19,0) 18%,rgba(16,17,19,0) 82%,rgba(16,17,19,1) 100%)}
+.hero-inner{padding:20px 32px 88px}
+.hero-col{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end}
+.hero .mark{width:52px;margin-bottom:24px}
+.hero h1{font-size:clamp(54px,8.6vw,128px);line-height:.9;letter-spacing:.14em;margin-left:-.02em}
+.hero .rule{width:100%;height:1px;background:var(--gold-deep);margin:26px 0 16px}
+.hero .tag{font-size:clamp(11px,1.05vw,14px);letter-spacing:.5em;color:var(--gold);font-weight:500}
+.hero-row{display:flex;flex-direction:column;gap:30px;padding-bottom:6px}
+.hero-row p{font-size:clamp(18px,1.6vw,22px);max-width:34ch;margin:0;line-height:1.5;color:#dcd7cc}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.bat-handle{font-size:14px;color:#bdb8ae;text-decoration:none}
+.bat-handle b{color:var(--gold);font-weight:600;border-bottom:1px solid var(--gold-deep)}
+.bat-handle:hover b{color:var(--cream)}
+
+/* ---------- Sections ---------- */
+section.block{padding:112px 0}
+section.dark{background:var(--ink);color:var(--cream)}
+section.stone{background:var(--stone)}
+.split{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+.lede{font-size:clamp(20px,1.9vw,25px);line-height:1.45;max-width:32ch;font-weight:400}
+.mute{color:var(--mute-l)}
+.dark .mute{color:var(--mute-d)}
+
+.facts.four{grid-template-columns:repeat(4,1fr)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:72px;border-top:1px solid var(--ink)}
+.facts div{padding:26px 28px 0 0}
+.facts b{display:block;font-variation-settings:"wdth" 125;font-weight:300;font-size:clamp(34px,4vw,54px);line-height:1;letter-spacing:.02em}
+.facts span{display:block;margin-top:12px;color:var(--mute-l);font-size:15px;max-width:26ch}
+
+.collect{display:grid;grid-template-columns:7fr 5fr;min-height:560px;background:var(--ink);color:var(--cream)}
+.collect .img{background:url("images/collection.jpg") center/cover}
+.collect .txt{padding:88px 64px;display:flex;flex-direction:column;justify-content:center}
+.collect h2{margin-bottom:24px}
+.collect ul{list-style:none;padding:0;margin:8px 0 36px}
+.collect li{padding:13px 0;border-top:1px solid var(--rule-d);color:#d8d3c8}
+
+.paths{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.paths a{display:block;padding:48px 48px 44px 0;text-decoration:none}
+.paths a+a{border-left:1px solid var(--ink);padding-left:48px}
+.paths h3{font-size:28px;font-variation-settings:"wdth" 125;font-weight:300;letter-spacing:.03em;margin-bottom:14px}
+.paths .go{display:inline-block;margin-top:18px;font-weight:600;border-bottom:1px solid var(--gold-deep);padding-bottom:2px}
+.paths a:hover .go{color:var(--gold-deep)}
+
+/* ---------- Sold gallery ---------- */
+.head-row{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 28px}
+.lot{display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.lot .ph{aspect-ratio:3/2;background:#222 center/cover no-repeat;position:relative}
+.lot .ph.nophoto{background:#1b1c1f url("logo.svg") center/40px auto no-repeat}
+.lot .tag{position:absolute;top:14px;left:14px;background:rgba(16,17,19,.82);color:var(--gold);font-size:12px;letter-spacing:.08em;font-weight:600;padding:6px 10px}
+.lot .tag.live{background:var(--gold);color:var(--ink)}
+.lot .tag.live::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--ink);margin-right:8px;vertical-align:1px;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.2}}
+.lot .meta{padding:16px 0;border-bottom:1px solid var(--rule-l)}
+.dark .lot .meta{border-color:var(--rule-d)}
+.lot .yr{font-size:13px;letter-spacing:.06em;color:var(--mute-l)}
+.dark .lot .yr{color:var(--mute-d)}
+.lot h3{margin:5px 0 8px;font-size:19px}
+.lot .bat-link{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;color:var(--gold-deep);border-bottom:1px solid currentColor;cursor:pointer}
+.dark .lot .bat-link{color:var(--gold)}
+.lot .bat-link:hover{color:inherit}
+.lot .row{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--mute-l)}
+.dark .lot .row{color:var(--mute-d)}
+.lot .row b{color:var(--ink);font-size:16px}
+.lot .vin{font-size:12px;letter-spacing:.04em;color:var(--mute-l);margin-top:6px;font-variant-numeric:tabular-nums}
+.dark .lot .vin{color:var(--mute-d)}
+.dark .lot .row b{color:var(--cream)}
+a.lot:hover h3{color:var(--gold-deep)}
+.dark a.lot:hover h3{color:var(--gold)}
+
+/* ---------- Inventory page ---------- */
+.page-head{background:var(--ink);color:var(--cream);padding:84px 0 56px}
+.page-head h1{font-size:clamp(40px,6.4vw,84px);letter-spacing:.1em}
+.page-head p{margin-top:20px;font-size:18px;color:#cfcbc2}
+.toolbar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--rule-l);position:sticky;top:110px;background:var(--cream);z-index:6}
+.toolbar{justify-content:flex-end}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+select,input,textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--rule-l);padding:11px 14px;border-radius:0}
+select:focus,input:focus,textarea:focus{border-color:var(--ink);outline:none}
+.count{font-size:14px;color:var(--mute-l)}
+.inv-sec{padding:48px 0 8px}
+.inv-sec:last-of-type{padding-bottom:88px}
+.inv-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid var(--ink);padding-bottom:14px;margin-bottom:32px}
+.inv-head h2{font-size:clamp(26px,3vw,36px);font-variation-settings:"wdth" 125;font-weight:300;letter-spacing:.04em}
+.slim{padding:22px 0 8px;font-size:16px}
+.slim p{margin:0}
+.pager{grid-column:1/-1;display:flex;justify-content:center;padding-top:8px}
+.empty{grid-column:1/-1;padding:56px 0;border-top:1px solid var(--ink)}
+.bat-strip{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:44px;background:var(--ink);color:var(--cream);margin-bottom:104px}
+.bat-strip p{margin:0;font-size:19px}
+
+/* ---------- Sell ---------- */
+.promise{list-style:none;padding:0;margin:28px 0 0}
+.promise li{padding:18px 0;border-top:1px solid var(--rule-l);display:grid;grid-template-columns:190px 1fr;gap:20px}
+.promise li b{font-weight:600}
+form.card{background:#fff;border:1px solid var(--rule-l);padding:40px}
+form.card h3{font-size:26px;font-variation-settings:"wdth" 125;font-weight:300;letter-spacing:.03em;margin-bottom:6px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}
+.fields label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+.fields .full{grid-column:1/-1}
+.fields input,.fields textarea,.fields select{width:100%}
+.fields .hint{font-weight:400;color:var(--mute-l)}
+.form-note{margin-top:16px;padding:14px 16px;border-left:2px solid var(--gold-deep);background:var(--stone);display:none;font-size:15px}
+.form-note.show{display:block}
+.buy-list{columns:2;column-gap:56px;max-width:none;padding:0;margin:0;list-style:none}
+.buy-list li{break-inside:avoid;padding:16px 0;border-top:1px solid var(--rule-d)}
+.buy-list b{display:block;font-size:19px;font-weight:500;font-variation-settings:"wdth" 112}
+.buy-list span{color:var(--mute-d);font-size:15px}
+
+/* ---------- Consign ---------- */
+.steps{list-style:none;padding:0;margin:52px 0 0;counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--gold-deep)}
+.steps li{counter-increment:s;padding:26px 24px 0 0}
+.steps li::before{content:counter(s);display:block;font-variation-settings:"wdth" 125;font-weight:250;font-size:46px;line-height:1;margin-bottom:16px;color:var(--gold)}
+.steps b{display:block;font-size:17px;margin-bottom:6px;font-weight:600}
+.steps span{font-size:15px;color:var(--mute-d)}
+.compare{width:100%;border-collapse:collapse;margin-top:40px;font-size:16px}
+.compare th,.compare td{text-align:left;padding:17px 14px;border-bottom:1px solid var(--rule-l);vertical-align:top}
+.compare thead th{border-bottom:1px solid var(--ink);font-weight:600}
+.compare td:first-child{font-weight:600;width:26%}
+.compare td.us{background:#fff}
+
+/* ---------- Case studies ---------- */
+.cases{list-style:none;padding:0;margin:32px 0 0;border-top:1px solid var(--ink)}
+.cases li{display:grid;grid-template-columns:4fr 3fr 5fr auto;gap:32px;align-items:center;padding:30px 0;border-bottom:1px solid var(--rule-l)}
+.c-yr{font-size:13px;letter-spacing:.06em;color:var(--mute-l)}
+.cases h3{margin:4px 0;font-size:19px}
+.c-note{font-size:14px;color:var(--mute-l)}
+.c-price{font-variation-settings:"wdth" 125;font-weight:300;font-size:clamp(30px,3.2vw,44px);letter-spacing:.02em;color:var(--gold-deep)}
+.c-ctx{font-size:15px;color:var(--mute-l);max-width:44ch}
+.c-ctx b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
+.c-link{font-weight:600;font-size:14px;white-space:nowrap;text-decoration:none;border-bottom:1px solid var(--gold-deep);padding-bottom:2px}
+.c-link:hover{color:var(--gold-deep)}
+@media (max-width:1000px){.cases li{grid-template-columns:1fr 1fr;gap:14px 24px}.c-ctx{grid-column:1/-1}}
+@media (max-width:760px){.cases li{grid-template-columns:1fr}}
+
+/* ---------- About ---------- */
+.timeline{list-style:none;padding:0;margin:0;border-left:1px solid var(--gold-deep)}
+.timeline li{padding:0 0 34px 28px;position:relative}
+.timeline li::before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;background:var(--gold)}
+.timeline b{display:block;font-variation-settings:"wdth" 125;font-weight:400;font-size:19px;letter-spacing:.02em}
+
+/* ---------- Footer ---------- */
+footer{background:var(--ink);color:var(--cream);padding:80px 0 40px;border-top:1px solid var(--rule-d)}
+.foot{display:grid;grid-template-columns:5fr 3fr 4fr;gap:48px}
+.foot>*{min-width:0}
+footer a{text-decoration:none;color:#c9c5bc}
+footer a:hover{color:var(--gold)}
+footer ul{list-style:none;padding:0;margin:0;line-height:2.1}
+.news{display:flex;margin-top:14px}
+.news input{flex:1;min-width:0;border:1px solid #3a3c40;background:transparent;color:var(--cream)}
+.news input::placeholder{color:#7d7a74}
+.news button{border:1px solid var(--gold);background:var(--gold);color:var(--ink);font:inherit;font-weight:600;padding:0 18px;cursor:pointer}
+.legal{margin-top:60px;padding-top:22px;border-top:1px solid var(--rule-d);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13.5px;color:#7d7a74}
+.sr{position:absolute;left:-9999px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1000px){
+  .split,.foot,.collect{grid-template-columns:1fr;gap:40px}
+  .facts.four{grid-template-columns:1fr 1fr}
+  .hero-col{grid-template-columns:1fr;gap:36px}
+  .collect .img{min-height:320px}
+  .collect .txt{padding:56px 32px}
+  .grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:28px}
+  .paths{grid-template-columns:1fr}
+  .paths a+a{border-left:0;border-top:1px solid var(--ink);padding-left:0}
+}
+@media (max-width:760px){
+  .menu-toggle{display:block}
+  nav.main{display:none;position:absolute;top:76px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--ink);border-bottom:1px solid var(--rule-d);padding:8px 24px 22px}
+  nav.main.open{display:flex}
+  nav.main a{padding:13px 0;width:100%}
+  nav.main a.btn{width:auto;margin-top:10px}
+  .lockup .sep,.lockup .wm small{display:none}
+  .wrap{padding:0 22px}
+  .hero-photo{height:58vw;min-height:240px;background-image:url("images/hero-alt.jpg");background-position:center}
+  .hero-inner{padding:8px 22px 56px}
+  .hero-col{grid-template-columns:1fr;gap:36px}
+  .hero h1{letter-spacing:.1em}
+  .hero .tag{letter-spacing:.35em}
+  .grid{grid-template-columns:1fr}
+  .facts,.facts.four{grid-template-columns:1fr}
+  .fields{grid-template-columns:1fr}
+  .buy-list{columns:1}
+  .promise li{grid-template-columns:1fr;gap:4px}
+  .steps{grid-template-columns:1fr}
+  section.block{padding:76px 0}
+  form.card{padding:26px}
+  .compare{font-size:14px}
+  .bat-strip{padding:30px}
+}
+
+/* ---------- Utility bar ---------- */
+.util{border-bottom:1px solid var(--rule-d);font-size:13px;color:#a9a59c}
+.util .wrap{display:flex;justify-content:flex-end;gap:24px;height:34px;align-items:center}
+.util a{text-decoration:none;display:inline-flex;align-items:center;gap:7px}
+.util a:hover{color:var(--gold)}
+.util a[hidden],.social a[hidden]{display:none}
+.util svg,.social svg{width:15px;height:15px;fill:currentColor}
+/* ---------- Options ---------- */
+.options{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.opt{background:#fff;border:1px solid var(--rule-l);padding:40px;display:flex;flex-direction:column}
+.opt h3{font-size:26px;font-variation-settings:"wdth" 125;font-weight:300;letter-spacing:.03em;margin-bottom:10px}
+.opt .promise{margin-top:18px;flex:1}
+.opt .promise li{grid-template-columns:150px 1fr}
+.opt .btn{align-self:flex-start;margin-top:24px}
+.radio-row{display:flex;gap:10px;flex-wrap:wrap}
+.radio-row label{flex-direction:row!important;align-items:center;gap:8px!important;border:1px solid var(--rule-l);padding:10px 14px;font-weight:500!important;cursor:pointer}
+.radio-row input{width:auto!important;accent-color:var(--ink)}
+.fields .group{grid-column:1/-1;font-size:12px;letter-spacing:.08em;color:var(--mute-l);border-top:1px solid var(--rule-l);padding-top:16px;margin-top:4px}
+/* ---------- Services ---------- */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:48px 28px}
+.svc .ph{aspect-ratio:3/2;background:#222 center/cover no-repeat;margin-bottom:18px}
+.svc h3{font-size:20px;margin-bottom:8px}
+.svc p{font-size:15.5px;color:var(--mute-l)}
+/* ---------- Search ---------- */
+.search{min-width:220px}
+/* ---------- Vehicle detail ---------- */
+.vdp{display:grid;grid-template-columns:8fr 4fr;grid-template-areas:"media info" "main info";gap:40px 48px;padding:40px 0 104px;align-items:start}
+.vdp-media{grid-area:media}.vdp-main{grid-area:main}.infobar{grid-area:info}
+.vdp .back{display:inline-block;margin:28px 0 0;font-size:14px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold-deep)}
+.vdp .big{aspect-ratio:3/2;background:#1b1c1f center/cover no-repeat}
+.vdp .big.nophoto{background:#1b1c1f url("logo.svg") center/70px auto no-repeat}
+.thumbs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:8px}
+.thumbs button{aspect-ratio:3/2;border:0;padding:0;background:#ccc center/cover;cursor:pointer}
+.thumbs button[aria-current="true"]{outline:2px solid var(--gold);outline-offset:-2px}
+.thumbs .more{background:var(--ink);color:var(--cream);font:inherit;font-size:13px;font-weight:600}
+.box{margin-top:40px;border-top:1px solid var(--ink);padding-top:22px}
+.box h2{font-size:24px;margin-bottom:14px}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin:0}
+.specs div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--rule-l);font-size:15px}
+.specs dt{color:var(--mute-l)}.specs dd{margin:0;font-weight:600;text-align:right}
+.infobar{position:sticky;top:100px;background:var(--ink);color:var(--cream);padding:30px}
+.infobar .tag{display:inline-block;font-size:12px;letter-spacing:.08em;font-weight:600;color:var(--gold);border:1px solid var(--gold-deep);padding:5px 9px}
+.infobar .tag.live{background:var(--gold);color:var(--ink)}
+.infobar h1{font-size:28px;line-height:1.15;margin:16px 0 4px;font-weight:500}
+.infobar .yr{color:var(--mute-d);font-size:14px;letter-spacing:.06em}
+.infobar .price{font-variation-settings:"wdth" 125;font-weight:300;font-size:38px;color:var(--gold);margin:20px 0 2px}
+.infobar .pnote{font-size:14px;color:var(--mute-d)}
+.infobar .acts{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+.infobar .acts .btn{justify-content:center}
+.infobar .small{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:13.5px}
+.infobar .small a{color:#cfcbc2;text-decoration:none;border-bottom:1px solid #4a4b4f}
+.infobar .small a:hover{color:var(--gold)}
+/* ---------- About block / legal ---------- */
+.about-band{display:grid;grid-template-columns:5fr 7fr;background:var(--ink);color:var(--cream)}
+.about-band .img{background:url("images/transport.jpg") center/cover;min-height:440px}
+.about-band .txt{padding:80px 64px;display:flex;flex-direction:column;justify-content:center}
+.legal-text{max-width:72ch}
+.legal-text h2{font-size:22px;margin:36px 0 10px}
+.social{display:flex;gap:14px;margin-top:22px}
+.social a{display:inline-flex;width:34px;height:34px;align-items:center;justify-content:center;border:1px solid #3a3c40;color:#c9c5bc}
+.social a:hover{border-color:var(--gold);color:var(--gold)}
+.info-list{list-style:none;padding:0;margin:22px 0 0}
+.info-list li{padding:14px 0;border-top:1px solid var(--rule-l)}
+.info-list span{display:block;font-size:13px;color:var(--mute-l)}
+@media (max-width:1000px){
+  .options,.svc,.about-band{grid-template-columns:1fr}
+  .vdp{grid-template-columns:1fr;grid-template-areas:"media" "info" "main"}
+  .svc{grid-template-columns:1fr 1fr}
+  .infobar{position:static}
+  .about-band .txt{padding:56px 32px}
+}
+@media (max-width:760px){
+  .util{display:none}
+  .svc{grid-template-columns:1fr}
+  .specs{grid-template-columns:1fr}
+  .thumbs{grid-template-columns:repeat(4,1fr)}
+  .opt{padding:26px}
+  .opt .promise li{grid-template-columns:1fr}
+  nav.main{top:76px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- Home: hero statement, values, available, mosaic ---------- */
+.hero h1{font-variation-settings:"wdth" 125;font-weight:250;font-size:clamp(40px,5.4vw,82px);line-height:1.04;letter-spacing:.02em;margin:0;text-transform:none}
+.hero-inner{padding-top:8px}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:72px}
+.values h3{font-size:24px;font-variation-settings:"wdth" 125;font-weight:300;letter-spacing:.03em;padding-top:20px;border-top:1px solid var(--gold-deep);margin-bottom:12px}
+.values p{margin:0;max-width:38ch}
+.avail{display:grid;grid-template-columns:8fr 4fr;gap:28px}
+.avail.solo{grid-template-columns:1fr}
+.avail .side{display:grid;gap:28px;grid-auto-rows:1fr}
+.feature{position:relative;display:block;min-height:520px;background:#1b1c1f center/cover no-repeat;color:var(--cream);text-decoration:none;overflow:hidden}
+.feature::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,17,19,0) 45%,rgba(16,17,19,.9) 100%)}
+.feature .tag{position:absolute;top:18px;left:18px;z-index:1;background:var(--gold);color:var(--ink);font-size:12px;letter-spacing:.08em;font-weight:600;padding:6px 10px}
+.feature .cap{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:32px;display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.feature .cap .yr{font-size:14px;letter-spacing:.06em;color:#cfcbc2}
+.feature .cap h3{font-size:clamp(26px,3vw,40px);font-variation-settings:"wdth" 125;font-weight:300;letter-spacing:.02em;margin:4px 0 6px}
+.feature .cap p{margin:0;color:#dcd7cc;font-size:15.5px}
+.feature .cap .btn{flex:none}
+.feature .ph-m{display:none}
+.tile{display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:30px;background:var(--ink);color:var(--cream);text-decoration:none;min-height:240px;position:relative;overflow:hidden}
+.tile.photo{background:#1b1c1f center/cover no-repeat}
+.tile.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,17,19,.25),rgba(16,17,19,.88))}
+.tile>*{position:relative;z-index:1}
+.tile .k{font-size:12px;letter-spacing:.08em;font-weight:600;color:var(--gold)}
+.tile h3{font-size:23px;font-variation-settings:"wdth" 125;font-weight:300;letter-spacing:.02em;margin-bottom:8px}
+.tile p{margin:0;color:#bdb8ae;font-size:15px}
+.tile .go{font-weight:600;font-size:14.5px;border-bottom:1px solid var(--gold-deep);padding-bottom:2px;align-self:flex-start}
+.tile:hover .go,.feature:hover h3{color:var(--gold)}
+.tile.light{background:var(--stone);color:var(--ink)}
+.tile.light p{color:var(--mute-l)}.tile.light .k{color:var(--gold-deep)}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:230px;gap:14px}
+.mosaic a{position:relative;grid-column:span 2;background:#1b1c1f center/cover no-repeat;color:var(--cream);text-decoration:none;overflow:hidden}
+.mosaic a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,17,19,0) 50%,rgba(16,17,19,.88) 100%);transition:opacity .2s}
+.mosaic a:nth-child(1){grid-column:1/5;grid-row:1/3}
+.mosaic a:nth-child(7){grid-column:1/3;grid-row:4}
+.mosaic a:nth-child(8){grid-column:1/3;grid-row:5}
+.mosaic a:nth-child(9){grid-column:3/7;grid-row:4/6}
+.mosaic .cap{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:16px 18px;display:flex;justify-content:space-between;align-items:end;gap:12px}
+.mosaic .cap small{display:block;font-size:12.5px;letter-spacing:.05em;color:#cfcbc2}
+.mosaic .cap b{display:block;font-weight:600;font-size:16px;line-height:1.25}
+.mosaic .cap span{font-size:14px;color:var(--gold);white-space:nowrap;font-weight:600}
+.mosaic a:nth-child(1) .cap b,.mosaic a:nth-child(9) .cap b{font-size:22px;font-weight:500}
+.mosaic a:hover .cap b{color:var(--gold)}
+.vdp .back{margin-top:40px}
+@media (max-width:1000px){
+  .values{grid-template-columns:1fr;gap:28px}
+  .avail{grid-template-columns:1fr}
+  .avail .side{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+  .feature{min-height:420px}
+}
+@media (max-width:760px){
+  .avail .side{grid-template-columns:1fr}
+  .feature{min-height:0;aspect-ratio:auto;display:flex;flex-direction:column;background-image:none!important;background:var(--ink)}
+  .feature::after{display:none}
+  .feature .ph-m{display:block;aspect-ratio:3/2;background:center/cover no-repeat;background-image:inherit}
+  .feature .cap{position:static;padding:22px}
+  .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .mosaic a,.mosaic a:nth-child(n){grid-column:span 1;grid-row:auto}
+  .mosaic a:nth-child(1),.mosaic a:nth-child(9){grid-column:1/3;grid-row:span 2}
+  .mosaic .cap{padding:10px 12px}.mosaic .cap b{font-size:14px}.mosaic .cap span{display:none}
+  .facts,.facts.four{grid-template-columns:1fr 1fr}
+}
+.founder{margin:0 0 44px;max-width:340px}
+.founder img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#000}
+.founder figcaption{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--ink)}
+.founder b{font-weight:600;font-size:17px}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="util"><div class="wrap">
+    <a id="util-phone" href="#" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span></span></a>
+    <a id="util-email" href="mailto:wolfluxuryvehicles@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7zm16 2.8-8 5-8-5V17h16z"/></svg><span>wolfluxuryvehicles@gmail.com</span></a>
+    <a href="https://bringatrailer.com/member/wolflv/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15h14l3-4h2v6h-2a2 2 0 0 1-4 0H8a2 2 0 0 1-4 0H3zM5 12l2-4h6l3 4z"/></svg><span>WolfLV on Bring a Trailer</span></a>
+  </div></div>
+  <div class="wrap bar">
+    <a class="lockup" href="#home" aria-label="Wolf Luxury Vehicles home">
+      <img src="logo.svg" alt="">
+      <span class="sep" aria-hidden="true"></span>
+      <span class="wm"><b>WOLF</b><small>LUXURY VEHICLES</small></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="main" id="nav">
+      <a href="#inventory" data-route="inventory">Inventory</a>
+      <a href="#sell" data-route="sell">Sell or consign</a>
+      <a href="#buying" data-route="buying">Cars we buy</a>
+      <a href="#services" data-route="services">Services</a>
+      <a href="#about" data-route="about">About</a>
+      <a href="#contact" class="btn" data-route="contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- =================== HOME =================== -->
+<div class="view" id="v-home">
+  <section class="hero">
+    <div class="hero-photo" role="img" aria-label="Purple McLaren 600LT Spider on a mountain road with snow-capped peaks behind"></div>
+    <div class="wrap hero-inner"><div class="hero-col">
+      <h1>Cars are our art&nbsp;form.</h1>
+      <div class="hero-row">
+        <p>We buy, sell and consign collector-grade automobiles. One dream car or an entire collection, we make it easy.</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#inventory">View inventory</a>
+          <a class="btn line" href="#sell">Sell your vehicle</a>
+        </div>
+        <a class="bat-handle" href="https://bringatrailer.com/member/wolflv/" target="_blank" rel="noopener">Find us on Bring a Trailer as <b>WolfLV</b></a>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="block" id="home-avail">
+    <div class="wrap">
+      <div class="head-row">
+        <h2>Available now</h2>
+        <a class="btn dark" href="#inventory">View inventory</a>
+      </div>
+      <div class="avail" id="home-avail-grid"></div>
+    </div>
+  </section>
+
+  <section class="block dark">
+    <div class="wrap">
+      <div class="head-row">
+        <div><h2>Sold by Wolf</h2><p class="mute" style="margin:12px 0 0;max-width:60ch" id="sold-count"></p></div>
+        <a class="btn line" href="#inventory">See everything we’ve sold</a>
+      </div>
+      <div class="mosaic" id="home-grid"></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="split">
+        <h2>Why work with us</h2>
+        <div>
+          <p class="lede">Buying or selling a collector car should be easy. We make it that way.</p>
+          <p class="mute">We work on relationships, not one-off transactions. Whether you’re buying or selling one dream car, or building or selling a whole collection, you deal with us directly from the first call to the wire.</p>
+        </div>
+      </div>
+      <div class="values">
+        <div><h3>Efficient</h3><p class="mute">Your cars stay where they are. We arrange the prep, photography, paperwork and shipping, so a sale doesn’t take over your month.</p></div>
+        <div><h3>Honest</h3><p class="mute">We describe every car exactly as it is, and we tell you what we think it will bring, even when that isn’t the number you hoped for.</p></div>
+        <div><h3>Market aware</h3><p class="mute">We follow the market closely and pick the right route for each car: auction, private sale or wholesale. Five of our auctions set a record for the model at the time.</p></div>
+      </div>
+      <div class="facts four">
+        <div><b>$100M+</b><span>In total vehicle sales</span></div>
+        <div><b id="bat-count">~50</b><span>Auctions on Bring a Trailer as WolfLV</span></div>
+        <div><b>5</b><span>Record results for the model at the time</span></div>
+        <div><b>2013</b><span>Licensed dealer since 2013</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="paths">
+        <a href="#sell">
+          <h3>Sell to us</h3>
+          <p class="mute">A firm offer, usually within 24 hours. Paid by wire. We handle the paperwork, payoff and pickup.</p>
+          <span class="go">Get an offer</span>
+        </a>
+        <a href="#consign">
+          <h3>Consign with us</h3>
+          <p class="mute">We’re an established Bring a Trailer seller (WolfLV). We manage the whole auction from your garage, built for the strongest result.</p>
+          <span class="go">How consignment works</span>
+        </a>
+      </div>
+    </div>
+  </section>
+  <section class="about-band">
+    <div class="img" role="img" aria-label="Yellow Ferrari F12tdf being loaded into an enclosed transporter"></div>
+    <div class="txt">
+      <h2>One car or a whole collection</h2>
+      <p style="margin-top:20px;color:#d8d3c8">Wolf Luxury Vehicles was founded by Aaron Riley in 2013 out of a lifelong passion for cars. We’ve sold everything from a Chevrolet Bel Air to a Bugatti Veyron, a Porsche Carrera GT and a Ferrari F12tdf, for first-time collectors and for some of the largest private collections in the country.</p>
+      <div style="margin-top:20px"><a class="btn line" href="#about">About us</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- =================== INVENTORY =================== -->
+<div class="view" id="v-inventory">
+  <div class="page-head">
+    <div class="wrap">
+      <h1 class="display">Inventory</h1>
+      <p>Cars for sale now, including live Bring a Trailer auctions, and cars we’ve sold on Bring a Trailer and privately.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="toolbar">
+      <div class="filters">
+        <label class="sr" for="f-q">Search</label>
+        <input id="f-q" class="search" type="search" placeholder="Search year, make or model">
+        <label class="sr" for="f-make">Manufacturer</label>
+        <select id="f-make"><option value="">All manufacturers</option></select>
+        <label class="sr" for="f-decade">Decade</label>
+        <select id="f-decade"><option value="">All decades</option></select>
+      </div>
+    </div>
+    <section class="inv-sec" id="inv-current-sec" aria-labelledby="h-current">
+      <div class="inv-head"><h2 id="h-current">Available now</h2><span class="count" id="count-current"></span></div>
+      <div class="grid" id="inv-current"></div>
+    </section>
+    <section class="inv-sec" aria-labelledby="h-sold">
+      <div class="inv-head"><h2 id="h-sold">Sold</h2><span class="count" id="count-sold"></span></div>
+      <div class="grid" id="inv-grid"></div>
+    </section>
+    <div class="bat-strip">
+      <p>See every auction, live and past, on our Bring a Trailer profile: <b style="color:var(--gold)">WolfLV</b>.</p>
+      <a class="btn" id="bat-profile" href="https://bringatrailer.com/member/wolflv/" target="_blank" rel="noopener">Open our Bring a Trailer profile</a>
+    </div>
+  </div>
+</div>
+
+<!-- =================== SELL OR CONSIGN =================== -->
+<div class="view" id="v-sell">
+  <div class="page-head">
+    <div class="wrap">
+      <h1 class="display">Sell or consign</h1>
+      <p>Two ways to sell your car. Sell it to us outright for a fast, firm offer, or consign it with us on Bring a Trailer, where we’re an established seller as WolfLV.</p>
+    </div>
+  </div>
+  <section class="block">
+    <div class="wrap options">
+      <div class="opt">
+        <h3>Sell to us</h3>
+        <p class="mute" style="margin:0">The quick route: one number, one wire.</p>
+        <ul class="promise">
+          <li><b>A firm offer</b><span class="mute">A number, not a range, usually within 24 hours.</span></li>
+          <li><b>We handle it all</b><span class="mute">Title, documents, loan payoff, pickup and shipping.</span></li>
+          <li><b>Paid by wire</b><span class="mute">Funds wired to you, or to your lender for a payoff.</span></li>
+        </ul>
+        <button class="btn dark" type="button" data-scroll="form" data-intent="Sell to Wolf">Get an offer</button>
+      </div>
+      <div class="opt">
+        <h3>Consign on Bring a Trailer</h3>
+        <p class="mute" style="margin:0">For the strongest result, with none of the work.</p>
+        <ul class="promise">
+          <li><b>Established seller</b><span class="mute">Millions in vehicles sold on Bring a Trailer as <a href="https://bringatrailer.com/member/wolflv/" target="_blank" rel="noopener">WolfLV</a>.</span></li>
+          <li><b>We come to you</b><span class="mute">Your car stays where it is. We coordinate prep, photos and inspections locally.</span></li>
+          <li><b>Start to finish</b><span class="mute">Listing, bidder questions, closing and shipping.</span></li>
+        </ul>
+        <button class="btn dark" type="button" data-scroll="form" data-intent="Consign on Bring a Trailer">Start a consignment</button>
+      </div>
+    </div>
+  </section>
+  <section class="block stone" id="form-sec">
+    <div class="wrap split">
+      <div>
+        <h2 style="font-size:clamp(26px,2.8vw,36px)">Tell us about your car</h2>
+        <p class="mute" style="margin-top:18px">One form for selling or consigning. We reply within one business day. If you’re selling outright, we usually have a firm offer for you within 24 hours.</p>
+        <p class="mute">Have a whole collection? Mention it in the notes and we’ll set up a visit.</p>
+      </div>
+      <form class="card" id="sell-form" novalidate>
+        <h3>Sell or consign</h3>
+        <div class="fields">
+          <div class="group">WHAT YOU’D LIKE TO DO</div>
+          <div class="full radio-row" role="radiogroup" aria-label="What you'd like to do">
+            <label><input type="radio" name="intent" value="Sell to Wolf" checked> Sell to Wolf</label>
+            <label><input type="radio" name="intent" value="Consign on Bring a Trailer"> Consign on Bring a Trailer</label>
+            <label><input type="radio" name="intent" value="Not sure yet"> Not sure yet</label>
+          </div>
+          <div class="group">YOUR CONTACT DETAILS</div>
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+          <label class="full">Email<input name="email" type="email" autocomplete="email" required></label>
+          <div class="group">THE CAR</div>
+          <label>Year<input name="year" inputmode="numeric" required></label>
+          <label>Make and model<input name="model" required></label>
+          <label>VIN<input name="vin" required maxlength="17"></label>
+          <label>Miles<input name="miles" inputmode="numeric" required></label>
+          <label class="full">Where is the car?<input name="location" placeholder="City and state"></label>
+          <div class="group">PHOTOS AND DOCUMENTS</div>
+          <label class="full">Photos <span class="hint">Exterior, interior, odometer</span><input type="file" name="photos" accept="image/*" multiple></label>
+          <label class="full">Documents <span class="hint">Title, service records, window sticker (optional)</span><input type="file" name="documents" accept="image/*,.pdf" multiple></label>
+          <label class="full">Anything we should know? <span class="hint">Options, service history, loan</span><textarea name="notes" rows="3"></textarea></label>
+        </div>
+        <button class="btn dark" type="submit">Send</button>
+        <div class="form-note" role="status"></div>
+      </form>
+    </div>
+  </section>
+  <section class="collect" id="consign-sec">
+    <div class="img" role="img" aria-label="Cars stored in a private collection garage"></div>
+    <div class="txt">
+      <h2>How consignment works</h2>
+      <ul>
+        <li>You don't need to ship your car to us</li>
+        <li>We coordinate detailers, repairs, photography and inspections locally</li>
+        <li>Wholesale-rate shipping for buyers and sellers</li>
+        <li>One car, or a collection of 30 or more</li>
+      </ul>
+    </div>
+  </section>
+  <section class="block dark" style="padding-top:24px">
+    <div class="wrap">
+      <ol class="steps">
+        <li><b>We come to you</b><span>We review the car or the whole collection on site.</span></li>
+        <li><b>Prep</b><span>Detailing, repairs and inspections, arranged locally.</span></li>
+        <li><b>Presentation</b><span>Professional photography, video and an accurate, complete write-up.</span></li>
+        <li><b>The auction</b><span>We run the listing end to end and answer every bidder question.</span></li>
+        <li><b>Close and ship</b><span>Paperwork, payment and shipping to the buyer.</span></li>
+      </ol>
+    </div>
+  </section>
+  <section class="block">
+    <div class="wrap">
+      <h2>Why work with us</h2>
+      <p class="mute" style="margin-top:12px">More than $100 million in vehicle sales since 2013, and millions sold on Bring a Trailer as WolfLV.</p>
+      <table class="compare">
+        <thead><tr><th></th><th>Typical dealer consignment</th><th>Wolf Luxury Vehicles</th></tr></thead>
+        <tbody>
+          <tr><td>Where the car goes</td><td>Shipped to their facility</td><td class="us">Stays in your collection</td></tr>
+          <tr><td>Prep and photos</td><td>Billed through, often marked up</td><td class="us">Coordinated locally, at cost</td></tr>
+          <tr><td>Shipping</td><td>Retail rates</td><td class="us">Wholesale rates, for buyer and seller</td></tr>
+          <tr><td>Scale</td><td>One car at a time</td><td class="us">One car or a whole collection</td></tr>
+        </tbody>
+      </table>
+      <div style="margin-top:96px">
+        <h2>Case studies</h2>
+        <p class="mute" style="margin:12px 0 8px">We manage every auction from start to finish: presentation, photography, bidder questions and timing. These are sales where we set a record against comparable cars at the time.</p>
+        <ol class="cases">
+          <li>
+            <div class="c-car"><span class="c-yr">2011 · Sep 2026</span><h3>Porsche 911 Carrera GTS Coupe 6-Speed</h3><span class="c-note">43,000 miles</span></div>
+            <div class="c-price">$178,000</div>
+            <div class="c-ctx"><b>A new high for the 997.2 Carrera GTS.</b> Comparable manual coupes have typically sold for $112,000–$113,000, and a 6,000-mile example brought $161,000.</div>
+            <a class="c-link" href="https://bringatrailer.com/listing/2011-porsche-911-carrera-gts-65/" target="_blank" rel="noopener">See the auction</a>
+          </li>
+          <li>
+            <div class="c-car"><span class="c-yr">2024 · Jul 2024</span><h3>Chevrolet Camaro ZL1 Collector Edition 6-Speed</h3><span class="c-note">One of 350 built</span></div>
+            <div class="c-price">$130,000</div>
+            <div class="c-ctx"><b>A record for the coupe at the time.</b> The next one sold a month later for $119,000.</div>
+            <a class="c-link" href="https://bringatrailer.com/listing/2024-chevrolet-camaro-coupe-26/" target="_blank" rel="noopener">See the auction</a>
+          </li>
+          <li>
+            <div class="c-car"><span class="c-yr">2023 · Jul 2024</span><h3>Dodge Challenger SRT Demon 170</h3><span class="c-note">9 miles</span></div>
+            <div class="c-price">$163,000</div>
+            <div class="c-ctx"><b>A record for the Demon 170 at the time.</b> Others in the same window sold for $145,600–$160,000.</div>
+            <a class="c-link" href="https://bringatrailer.com/listing/2023-dodge-challenger-srt-demon-170-118/" target="_blank" rel="noopener">See the auction</a>
+          </li>
+          <li>
+            <div class="c-car"><span class="c-yr">2023 · Jul 2024</span><h3>Dodge Challenger Black Ghost Last Call</h3><span class="c-note">12 miles</span></div>
+            <div class="c-price">$161,500</div>
+            <div class="c-ctx"><b>A record for the Black Ghost at the time.</b> Comparable cars sold for $145,000 in June and $130,000 a week after ours.</div>
+            <a class="c-link" href="https://bringatrailer.com/listing/2023-dodge-challenger-black-ghost-last-call/" target="_blank" rel="noopener">See the auction</a>
+          </li>
+          <li>
+            <div class="c-car"><span class="c-yr">2008 · Oct 2025</span><h3>Ford Mustang Shelby GT500KR</h3><span class="c-note">56 miles</span></div>
+            <div class="c-price">$62,000</div>
+            <div class="c-ctx"><b>A record for the GT500KR at the time.</b> An 18-mile GT500KR sold for $55,000 the year before.</div>
+            <a class="c-link" href="https://bringatrailer.com/listing/2008-ford-mustang-shelby-gt500kr-21/" target="_blank" rel="noopener">See the auction</a>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section class="block dark" style="padding:72px 0">
+    <div class="wrap head-row" style="margin:0;align-items:center">
+      <div><h2>Cars we’re buying</h2><p class="mute" style="margin:12px 0 0;max-width:52ch">Ferrari, Lamborghini, McLaren, Porsche, Ford GT and more. See the full list of models we’re looking for.</p></div>
+      <a class="btn" href="#buying">See the list</a>
+    </div>
+  </section>
+</div>
+
+
+<div class="view" id="v-buying">
+  <div class="page-head">
+    <div class="wrap">
+      <h1 class="display">Cars we buy</h1>
+      <p>We buy outright or take cars on consignment. If yours is on this list, or it’s rare and collectible and isn’t, we’d like to hear about it.</p>
+    </div>
+  </div>
+  <section class="block dark">
+    <div class="wrap">
+      
+      <ul class="buy-list">
+        <li><b>Ferrari</b><span>Any Ferrari from 1988 to 2020. 355, 360 and 360 Challenge Stradale (gated 6-speed), F430, 430 Scuderia and Scuderia Spider 16M, 458 Italia, 458 Speciale and Speciale Aperta, 488 GTB, 488 Pista, F8 Tributo and F8 Spider, 550 Maranello and 550 Barchetta, 575M Superamerica, 599 GTB, F40, F50, Enzo, LaFerrari</span></li>
+        <li><b>Lamborghini</b><span>Diablo (including VT), Murciélago and Murciélago SV, Aventador, Aventador SV and SVJ, Huracán Performante and STO, Sesto Elemento</span></li>
+        <li><b>McLaren</b><span>650S Le Mans, 675LT, 600LT, 720S, 750S, 765LT and 765LT Spider, P1, Senna</span></li>
+        <li><b>Porsche 911, 1988 to today</b><span>964 and 993, any variant. 996 Turbo, Turbo S, GT3 and GT2. 997: any manual car, plus Turbo, Turbo S, GT3 RS 3.8, GT3 RS 4.0 and GT2 RS. 991: any manual car, plus Turbo, Turbo S, GT3, GT3 RS, GT2 RS and Speedster. 992: any manual car, plus Turbo, Turbo S, GT3, GT3 RS, GT2 RS and S/T. Always a buyer for Paint to Sample (PTS) cars</span></li>
+        <li><b>Porsche, other</b><span>Carrera GT, Boxster Spyder and Spyder RS, Cayman GT4 and GT4 RS, Singer-reimagined 911s</span></li>
+        <li><b>Ford</b><span>Ford GT, first and second generation, including Gulf Heritage editions. Shelby GT350 and GT350R (2016–2020), Shelby GT500 (2020 on), Mustang Boss 429 (1969–1970), 1965 Shelby GT350, 1967 Shelby GT500</span></li>
+        <li><b>Mercedes-Benz</b><span>G550, G63, G65, G 550 4x4², G63 AMG 6x6, SLS AMG, CLK 63 Black Series and every AMG Black Series, SLR McLaren, 190E 2.5-16 Evolution II</span></li>
+        <li><b>BMW</b><span>M3 (every generation, including the E36 Lightweight), M4 and M4 GTS, M5 (every generation), 850CSi</span></li>
+        <li><b>Bugatti, Pagani, Rolls-Royce and Bentley</b><span>Bugatti Veyron and Chiron, any Pagani, Rolls-Royce, and most Bentley models</span></li>
+        <li><b>Also wanted</b><span>Lexus LFA (including the Nürburgring Package), Aston Martin DBS and V12 Vantage S with manual gearboxes, Nissan Skyline GT-R R34, Ariel Atom 3</span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="block" style="padding:72px 0">
+    <div class="wrap head-row" style="margin:0;align-items:center">
+      <h2>Have one of these?</h2>
+      <a class="btn dark" href="#sell">Tell us about your car</a>
+    </div>
+  </section>
+</div>
+
+<!-- =================== SERVICES =================== -->
+<div class="view" id="v-services">
+  <div class="page-head">
+    <div class="wrap">
+      <h1 class="display">Services</h1>
+      <p>Everything it takes to buy, sell or manage collector cars, handled for you, wherever your cars are.</p>
+    </div>
+  </div>
+  <section class="block">
+    <div class="wrap svc">
+      <div><div class="ph" style="background-image:url('images/carrera-gts.jpg')"></div><h3>Bring a Trailer auction management</h3><p>We run your auction start to finish as WolfLV: write-up, photography, bidder questions, reserve strategy, closing and payment.</p></div>
+      <div><div class="ph" style="background-image:url('images/turbo-s.jpg')"></div><h3>Direct purchase</h3><p>Prefer a clean, fast sale? We make a firm offer, usually within 24 hours, handle the payoff and title, and pay by wire.</p></div>
+      <div><div class="ph" style="background-image:url('images/collection.jpg')"></div><h3>On-site collection management</h3><p>We come to your collection and coordinate detailing, repairs and inspections locally, so your cars never leave home until they’re sold.</p></div>
+      <div><div class="ph" style="background-image:url('images/600lt-spider.jpg')"></div><h3>Photography and video</h3><p>Professional photos and walkaround video that show a car accurately and completely, the way serious buyers expect.</p></div>
+      <div><div class="ph" style="background-image:url('images/transport.jpg')"></div><h3>Transport and logistics</h3><p>Enclosed and open transport at wholesale rates for our buyers and sellers, plus title, document and payoff handling.</p></div>
+      <div><div class="ph" style="background-image:url('images/veyron.jpg')"></div><h3>Car sourcing</h3><p>Looking for something rare? We find off-market exotics and classics through our network of collectors and dealers.</p></div>
+    </div>
+    <div class="wrap" style="margin-top:64px"><a class="btn dark" href="#contact">Talk to us</a></div>
+  </section>
+</div>
+
+<!-- =================== VEHICLE DETAIL =================== -->
+<div class="view" id="v-car">
+  <div class="wrap">
+    <a class="back" href="#inventory">Back to inventory</a>
+    <div class="vdp" id="vdp"></div>
+  </div>
+</div>
+
+<!-- =================== ABOUT =================== -->
+<div class="view" id="v-about">
+  <div class="page-head">
+    <div class="wrap">
+      <h1 class="display">About</h1>
+      <p>Cars are art, or at least they’re our art form. We help people buy and sell the ones worth keeping.</p>
+    </div>
+  </div>
+  <section class="block">
+    <div class="wrap split">
+      <div>
+      <figure class="founder"><img src="images/aaron-riley.jpg" alt="Aaron Riley, founder of Wolf Luxury Vehicles" loading="lazy"><figcaption><b>Aaron Riley</b><span class="mute">Founder</span></figcaption></figure>
+      <ul class="timeline">
+        <li><b>2013</b><span class="mute">Licensed as a dealer in Florida.</span></li>
+        <li><b>Bring a Trailer</b><span class="mute">An established seller as WolfLV, with five record results.</span></li>
+        <li><b>Today</b><span class="mute">More than $100 million in vehicle sales, for first-time collectors and some of the largest private collections in the US.</span></li>
+      </ul>
+      </div>
+      <div>
+        <p class="lede">Wolf Luxury Vehicles was founded by Aaron Riley in 2013, out of a lifelong passion for cars.</p>
+        <p>We deal in collector-grade automobiles: limited-production and rare cars, from American muscle to modern exotics. Since 2013 that has added up to more than $100 million in vehicle sales, including millions of dollars on Bring a Trailer, from a 1929 Packard Speedster to a Dodge Demon 170.</p>
+        <p>Cars we’ve sold include a Bugatti Veyron, a Porsche Carrera GT, a Ferrari F12tdf, a Ferrari 458 Speciale Aperta and a McLaren P1.</p>
+        <p>The business runs on relationships. Whether you’re buying or selling one dream car, or building or selling a whole collection, you deal with us directly, and we aim to be the first call the next time too. We’re efficient, honest and market aware: we represent every car accurately, handle the logistics, and know what a car should bring before it goes to market.</p>
+        <p>Aaron holds an MBA in finance from Jacksonville University. Outside the car world he has built and run other companies, including an ISO-accredited testing laboratory that made the Inc. 5000.</p>
+        <p>We also find cars. If you’re looking for something rare and off market, tell us what it is.</p>
+        <p style="margin-top:30px"><a class="btn dark" href="#contact">Talk to us</a></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- =================== CONTACT =================== -->
+<div class="view" id="v-contact">
+  <div class="page-head">
+    <div class="wrap">
+      <h1 class="display">Contact</h1>
+      <p>Buying, selling, consigning, or looking for something specific. We reply within one business day.</p>
+    </div>
+  </div>
+  <section class="block">
+    <div class="wrap split">
+      <div>
+        <h2 style="font-size:clamp(26px,2.8vw,36px)">Reach us directly</h2>
+        <ul class="info-list" id="info-list"></ul>
+        <p class="mute" style="margin-top:22px">Selling a car? The <a href="#sell">sell or consign form</a> is the fastest route.</p>
+      </div>
+      <form class="card" id="contact-form" novalidate>
+        <h3>Send a message</h3>
+        <div class="fields">
+          <label>Name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+          <label class="full">Email<input name="email" type="email" autocomplete="email" required></label>
+          <label class="full">I'm interested in
+            <select name="topic">
+              <option>A car in your inventory</option>
+              <option>Buying a car</option>
+              <option>Selling a car</option>
+              <option>Consigning</option>
+              <option>A private collection review</option>
+              <option>Finding an off-market car</option>
+            </select>
+          </label>
+          <label class="full">Message<textarea name="message" rows="4"></textarea></label>
+        </div>
+        <button class="btn dark" type="submit">Send message</button>
+        <div class="form-note" role="status"></div>
+      </form>
+    </div>
+  </section>
+</div>
+<!-- =================== PRIVACY / TERMS =================== -->
+<div class="view" id="v-privacy">
+  <div class="page-head"><div class="wrap"><h1 class="display">Privacy</h1><p>How we handle the information you share with us.</p></div></div>
+  <section class="block"><div class="wrap legal-text">
+    <p class="mute">Last updated November 2026.</p>
+    <h2>What we collect</h2><p>When you contact us, ask for an offer, consign a car or join our list, we collect what you give us: your name, email, phone number, vehicle details, photos and documents. Like most websites, we may also collect basic, non-identifying usage data such as pages visited.</p>
+    <h2>How we use it</h2><p>We use your information to respond to you, evaluate and buy or sell vehicles, prepare consignment paperwork, arrange transport, and send our monthly list if you sign up. We don’t sell your personal information.</p>
+    <h2>Who we share it with</h2><p>Only the people needed to complete your transaction, such as auction platforms, transport companies, lenders handling a payoff, and our service providers. We may also share information when the law requires it.</p>
+    <h2>Your choices</h2><p>You can unsubscribe from our emails at any time, and you can ask us to update or delete your information by emailing <a href="mailto:wolfluxuryvehicles@gmail.com">wolfluxuryvehicles@gmail.com</a>.</p>
+    <h2>Contact</h2><p>Questions about this policy: <a href="mailto:wolfluxuryvehicles@gmail.com">wolfluxuryvehicles@gmail.com</a>.</p>
+  </div></section>
+</div>
+<div class="view" id="v-terms">
+  <div class="page-head"><div class="wrap"><h1 class="display">Terms</h1><p>The terms for using this website.</p></div></div>
+  <section class="block"><div class="wrap legal-text">
+    <p class="mute">Last updated November 2026.</p>
+    <h2>Information on this site</h2><p>We work to describe every vehicle accurately, but listings, photos, prices and availability can change and may contain errors. Nothing on this site is an offer to sell until confirmed in writing by Wolf Luxury Vehicles Inc.</p>
+    <h2>Offers and consignments</h2><p>Offers to purchase and consignment arrangements are subject to inspection, title verification and a signed written agreement. A guaranteed offer is based on the information and photos you provide.</p>
+    <h2>Third-party sites</h2><p>This site links to Bring a Trailer and other websites we don’t control. Their terms and privacy policies apply when you use them.</p>
+    <h2>Intellectual property</h2><p>The Wolf Luxury Vehicles name, logo, photos and content on this site belong to Wolf Luxury Vehicles Inc. or are used with permission.</p>
+    <h2>Contact</h2><p><a href="mailto:wolfluxuryvehicles@gmail.com">wolfluxuryvehicles@gmail.com</a></p>
+  </div></section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="lockup" href="#home"><img src="logo.svg" alt=""><span class="sep" aria-hidden="true"></span><span class="wm"><b>WOLF</b><small>LUXURY VEHICLES</small></span></a>
+        <p style="margin-top:24px;color:var(--mute-d);max-width:38ch">Buying, selling and consigning collector-grade automobiles since 2013.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/Wolfluxuryvehicles/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6c0-.9.6-1 1-1h3V1h-4c-3.3 0-4 2.5-4 4v3H7v4h3v11h4V12h3.4l.6-4z"/></svg></a>
+          <a id="social-ig" href="#" target="_blank" rel="noopener" aria-label="Instagram" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.3 2.3 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.6.1 3.9 1.4 4 4 .1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.6-1.4 3.9-4 4-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.6-.1-3.9-1.4-4-4-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.6 1.4-3.9 4-4 1-.1 1.3-.1 4-.1z"/></svg></a>
+          <a href="https://bringatrailer.com/member/wolflv/" target="_blank" rel="noopener" aria-label="WolfLV on Bring a Trailer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15h14l3-4h2v6h-2a2 2 0 0 1-4 0H8a2 2 0 0 1-4 0H3zM5 12l2-4h6l3 4z"/></svg></a>
+        </div>
+      </div>
+      <ul>
+        <li><a href="#inventory">Inventory</a></li>
+        <li><a href="#sell">Sell or consign</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#buying">Cars we buy</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://bringatrailer.com/member/wolflv/" target="_blank" rel="noopener">WolfLV on Bring a Trailer</a></li>
+      </ul>
+      <div>
+        <b style="font-weight:600">The monthly list</b>
+        <p style="color:var(--mute-d);margin:6px 0 0;font-size:15px">Cars we sold this month, cars we're hunting, and off-market cars for sale.</p>
+        <form class="news" id="news-form" novalidate>
+          <label for="news-email" class="sr">Email</label>
+          <input id="news-email" name="email" type="email" placeholder="Your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="news-note form-note" role="status" style="background:transparent;border-color:var(--gold);color:#cfcbc2"></p>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span id="yr"></span> Wolf Luxury Vehicles Inc. Licensed dealer. <a href="#privacy">Privacy</a> · <a href="#terms">Terms</a></span>
+      <span>wolfvehicles.com · <a href="https://bringatrailer.com/member/wolflv/" target="_blank" rel="noopener">WolfLV on Bring a Trailer</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* =====================================================================
+   SITE SETTINGS
+   ===================================================================== */
+const SETTINGS = {
+  batProfileUrl: "https://bringatrailer.com/member/wolflv/",
+  batAuctionCount: "~50",   // total auctions run on Bring a Trailer as WolfLV. Blank = count the sold auctions listed below.
+  formEndpoint: "https://formsubmit.co/ajax/wolfluxuryvehicles@gmail.com",  // FormSubmit: every form emails wolfluxuryvehicles@gmail.com
+  email: "wolfluxuryvehicles@gmail.com",
+  phone: "",                 // e.g. "(904) 555-0100" — shows in the header and contact page when filled in
+  address: "",               // e.g. "700 Mill Creek Rd, Unit 3, Jacksonville, FL 32211"
+  instagram: ""              // full Instagram URL
+};
+
+/* =====================================================================
+   INVENTORY — one entry per car.
+   status: "forsale" (in inventory), "live" (on Bring a Trailer now) or "sold"
+   year: leave null if unsure     price: asking or hammer price (number)   url: Bring a Trailer listing
+   status can also be "offmarket" (shown as an Off market tile, no price) or "soon" (Coming soon).
+   Optional: miles, vin, desc, photos:["a","b"] (extra gallery images), options:["..."], newArrival:true
+   ===================================================================== */
+const LISTINGS = [
+  {year:1972, decade:1970, make:"Chevrolet", model:"C20 Pickup 454", status:"forsale", url:"https://bringatrailer.com/listing/1972-chevrolet-c20-pickup-37/", vin:"CCE242Z142555", miles:"37k", photo:"c20-1", photos:["c20-2","c20-3","c20-4","c20-5"], desc:"37k miles shown. Fitted with a 454ci V8 and a 3-speed automatic, with a short-bed conversion and metallic green paint. Available now. Contact us for pricing; photos are on the Bring a Trailer listing."},
+  {year:2012, decade:2010, make:"Ram", model:"3500 with Carli Lift", status:"soon", vin:"3C63D3EL7CG157537", miles:"72,171", desc:"72,171 miles. Fitted with a $20k Carli suspension lift. Being prepared for sale; ask us for early details."},
+  {year:2013, decade:2010, make:"Audi", model:"S7 Prestige", status:"forsale", price:38999, vin:"WAUW2BFC5DN089460", miles:"4,200", photo:"s7-1", photos:["s7-2","s7-3","s7-4","s7-5","s7-6","s7-7","s7-8","s7-9"], desc:"4,200 miles. One family owned and always serviced at the dealer. Available now for $38,999. Contact us for records or to arrange a viewing."},
+  {year:2011, decade:2010, make:"Porsche", model:"911 Carrera GTS Coupe 6-Speed", status:"sold", price:178000, date:"Sep 2026", url:"https://bringatrailer.com/listing/2011-porsche-911-carrera-gts-65/", vin:"WP0AB2A96BS721454", miles:"43k", photo:"carrera-gts"},
+  {year:2017, decade:2010, make:"Mercedes-Benz", model:"S550 Cabriolet", status:"sold", price:63500, date:"Aug 2026", url:"https://bringatrailer.com/listing/2017-mercedes-benz-s550-cabriolet-23/", photo:"s550-1", photos:["s550-2","s550-3"], vin:"WDDXK8CB6HA025288", miles:"35k"},
+  {year:2025, decade:2020, make:"Ford", model:"F-150 Raptor R Hennessey VelociRaptoR 1000", status:"sold", price:185000, date:"Aug 2026", url:"https://bringatrailer.com/listing/2025-ford-f-150-raptor-r-19/", vin:"1FTFW1RJ4SFB98351", miles:"1,300", photo:"raptor-r"},
+  {year:2005, decade:2000, make:"Dodge", model:"Ram SRT-10 6-Speed", status:"sold", price:39500, date:"Jul 2026", url:"https://bringatrailer.com/listing/2005-dodge-ram-srt-10-126/", photo:"ram-1", photos:["ram-2","ram-3"], vin:"3D3HA16HX5G789139", miles:"12k"},
+  {year:1970, decade:1970, make:"Ford", model:"Mustang SportsRoof, Boss 302 look", status:"sold", price:36000, date:"Jul 2026", url:"https://bringatrailer.com/listing/1970-ford-mustang-sportsroof/", photo:"boss302-1", photos:["boss302-2","boss302-3"], vin:"0F02F119092", miles:"53k, TMU"},
+  {year:1965, decade:1960, make:"International Harvester", model:"Scout 800 4x4", status:"sold", price:42500, date:"Jul 2026", url:"https://bringatrailer.com/listing/1965-international-harvester-scout-800-11/", photo:"scout-1", photos:["scout-2","scout-3"], vin:"FC154047A", miles:"84, TMU"},
+  {year:1970, decade:1970, make:"Chevrolet", model:"Chevelle Malibu Sport Coupe 4-Speed", status:"sold", price:42750, date:"Dec 2025", url:"https://bringatrailer.com/listing/1970-chevrolet-chevelle-125/", vin:"135370F156945", miles:"6k, TMU", photo:"chevelle"},
+  {year:1968, decade:1960, make:"Ford", model:"Mustang Fastback Cobra Jet", status:"sold", price:125000, date:"Oct 2025", url:"https://bringatrailer.com/listing/1968-ford-mustang-326/", photo:"cj68-1", photos:["cj68-2","cj68-3"], vin:"8F02S135045", miles:"321"},
+  {year:1947, decade:1940, make:"Ford", model:"Super Deluxe Woodie Wagon", status:"sold", price:37250, date:"Oct 2025", url:"https://bringatrailer.com/listing/1947-ford-super-deluxe-36/", photo:"woodie47-1", photos:["woodie47-2","woodie47-3"], vin:"799A1519279", miles:"~61k, TMU"},
+  {year:2008, decade:2000, make:"Ford", model:"Mustang Shelby GT500KR", status:"sold", price:62000, date:"Oct 2025", url:"https://bringatrailer.com/listing/2008-ford-mustang-shelby-gt500kr-21/", vin:"1ZVHT88S785195766", miles:"56", photo:"gt500kr"},
+  {year:2002, decade:2000, make:"Ford", model:"Thunderbird", status:"sold", price:26000, date:"Oct 2025", url:"https://bringatrailer.com/listing/2002-ford-thunderbird-329/", vin:"1FAHP60A02Y104606", miles:"10k", photo:"thunderbird"},
+  {year:1955, decade:1950, make:"Chevrolet", model:"Bel Air Convertible", status:"sold", price:64003, date:"Sep 2025", url:"https://bringatrailer.com/listing/1955-chevrolet-bel-air-204/", vin:"VC55B026360", photo:"bel-air"},
+  {year:2019, decade:2010, make:"Lincoln", model:"Continental 80th Anniversary Coach Door", status:"sold", price:110000, date:"Sep 2025", url:"https://bringatrailer.com/listing/2019-lincoln-continental-2/", photo:"lincoln19-1", photos:["lincoln19-2","lincoln19-3"], vin:"1LN6L9BC1K5609869", miles:"10k"},
+  {year:1966, decade:1960, make:"Dodge", model:"Charger 383", status:"sold", price:70000, date:"Sep 2025", url:"https://bringatrailer.com/listing/1966-dodge-charger-46/", vin:"XP29G61188643", miles:"54k, TMU", photo:"charger"},
+  {year:1969, decade:1960, make:"Chevrolet", model:"Corvette Coupe Race Car", status:"sold", price:15500, date:"Sep 2025", url:"https://bringatrailer.com/listing/1969-chevrolet-corvette-coupe-76/", photo:"vette69-1", photos:["vette69-2","vette69-3"]},
+  {year:1974, decade:1970, make:"Ford", model:"Bronco 302 3-Speed", status:"sold", price:50000, date:"Aug 2025", url:"https://bringatrailer.com/listing/1974-ford-bronco-316/", photo:"bronco74-1", photos:["bronco74-2","bronco74-3"], vin:"U15GLT85881", miles:"22k, TMU"},
+  {year:1977, decade:1970, make:"Lincoln", model:"Continental Mark V", status:"sold", price:19250, date:"Aug 2025", url:"https://bringatrailer.com/listing/1977-lincoln-continental-mark-v-27/", photo:"markv77-1", photos:["markv77-2","markv77-3"], vin:"7Y89A939765", miles:"8k"},
+  {year:2003, decade:2000, make:"BMW", model:"Z4 Roadster 2.5i 5-Speed", status:"sold", price:10250, date:"Jul 2025", url:"https://bringatrailer.com/listing/2003-bmw-z4-roadster-109-2/", photo:"z4-1", photos:["z4-2","z4-3"], vin:"4USBT334X3LR66742", miles:"73k"},
+  {year:2003, decade:2000, make:"BMW", model:"Z4 Roadster 2.5i 5-Speed", status:"sold", price:7000, date:"Jun 2025", url:"https://bringatrailer.com/listing/2003-bmw-z4-roadster-109/", photo:"z4-1", photos:["z4-2","z4-3"], vin:"4USBT334X3LR66742", miles:"73k"},
+  {year:2018, decade:2010, make:"BMW", model:"540i xDrive M Sport", status:"sold", price:31500, date:"Jun 2025", url:"https://bringatrailer.com/listing/2018-bmw-540i-2/", photo:"bmw540-1", photos:["bmw540-2","bmw540-3"], vin:"WBAJE7C51JG891380", miles:"10k"},
+  {year:1949, decade:1940, make:"Willys-Overland", model:"Jeepster", status:"sold", price:33553, date:"Sep 2024", url:"https://bringatrailer.com/listing/1949-willys-overland-jeepster-8/", photo:"jeepster49-1", photos:["jeepster49-2","jeepster49-3"], vin:"VJ310409", miles:"3,300, TMU"},
+  {year:1954, decade:1950, make:"Cadillac", model:"Eldorado Convertible", status:"sold", price:68000, date:"Aug 2024", url:"https://bringatrailer.com/listing/1954-cadillac-eldorado-9-2/", vin:"546267SX", miles:"18k, TMU", photo:"eldorado"},
+  {year:1987, decade:1980, make:"Buick", model:"Grand National", status:"sold", price:40000, date:"Aug 2024", url:"https://bringatrailer.com/listing/1987-buick-grand-national-211-2/", vin:"1G4GJ1171HP444564", miles:"47k", photo:"grand-national"},
+  {year:1957, decade:1950, make:"Chevrolet", model:"210 Sport Coupe", status:"sold", price:28250, date:"Aug 2024", url:"https://bringatrailer.com/listing/1957-chevrolet-210-17-2/", photo:"chevy57-1", photos:["chevy57-2","chevy57-3"], vin:"B57K102867", miles:"10k, TMU"},
+  {year:1929, decade:1920, make:"Packard", model:"626 Speedster Roadster", status:"sold", price:170000, date:"Aug 2024", url:"https://bringatrailer.com/listing/1929-packard-626-speedster-runabout/", vin:"166984", miles:"15, TMU", photo:"packard"},
+  {year:1973, decade:1970, make:"Plymouth", model:"Duster 340", status:"sold", price:19250, date:"Jul 2024", url:"https://bringatrailer.com/listing/1973-plymouth-duster-13/", photo:"duster73-1", photos:["duster73-2","duster73-3"], vin:"VS29H3B132553", miles:"300, TMU"},
+  {year:2024, decade:2020, make:"Chevrolet", model:"Camaro ZL1 Collector Edition", status:"sold", price:130000, date:"Jul 2024", url:"https://bringatrailer.com/listing/2024-chevrolet-camaro-coupe-26/", vin:"1G1FJ1R67R0107203", miles:"7", photo:"camaro-zl1"},
+  {year:2023, decade:2020, make:"Dodge", model:"Challenger SRT Demon 170", status:"sold", price:163000, date:"Jul 2024", url:"https://bringatrailer.com/listing/2023-dodge-challenger-srt-demon-170-118/", photo:"demon-1", photos:["demon-2","demon-3"], vin:"2C3CDZL90PH100853", miles:"9"},
+  {year:2023, decade:2020, make:"Dodge", model:"Challenger Black Ghost Last Call", status:"sold", price:161500, date:"Jul 2024", url:"https://bringatrailer.com/listing/2023-dodge-challenger-black-ghost-last-call/", photo:"blackghost-1", photos:["blackghost-2","blackghost-3"], vin:"2C3CDZL94PH586342", miles:"12"},
+  {year:2017, decade:2010, make:"Meyers", model:"Manx", status:"sold", price:41000, date:"Jul 2024", url:"https://bringatrailer.com/listing/2017-meyers-manx-kickout-i-think/", photo:"manx-1", photos:["manx-2","manx-3"], vin:"N-CM-023--17", miles:"6k"},
+  {year:1962, decade:1960, make:"Lincoln", model:"Continental Convertible", status:"sold", price:186000, date:"May 2024", url:"https://bringatrailer.com/listing/1962-lincoln-continental-54/", photo:"lincoln62-1", photos:["lincoln62-2","lincoln62-3"], vin:"2Y86H417868", miles:"81k"}
+];
+
+/* Cars sold outside Bring a Trailer (photo gallery). */
+const PRIVATE = [
+  {year:2020, decade:2020, make:"Ford",         model:"GT", miles:792, vin:"2FAGP9DW2LH100037", photo:"fordgt20w-1", photos:["fordgt20w-2","fordgt20w-3"], desc:"Frozen White with the carbon fiber exterior and carbon graphics packages."},
+  {year:2016, decade:2010, make:"Ferrari",      model:"F12tdf",                 photo:"f12tdf"},
+  {year:2020, decade:2020, make:"Ford",         model:"GT Heritage Edition",    photo:"ford-gt-2", vin:"2FAGP9EW2LH100067", miles:"332"},
+  {year:null, decade:2010, make:"McLaren",      model:"600LT Spider",           photo:"600lt-spider"},
+  {year:2017, decade:2010, make:"Lamborghini",  vin:"ZHWUG4ZD1HLA06064", model:"Aventador S",            photo:"aventador-s"},
+  {year:2016, decade:2010, make:"Porsche",      model:"911 R",                  photo:"911-r"},
+  {year:null, decade:2000, make:"Ford",         model:"GT",                     photo:"ford-gt-1"},
+  {year:2011, decade:2010, make:"Porsche",      model:"911 Turbo S",            photo:"turbo-s", vin:"WP0AD2A93BS766684", miles:"39k", desc:"Guards Red."},
+  {year:2022, decade:2020, make:"Ferrari",      vin:"ZFF93LMA7N0281239", model:"F8 Spider",              photo:"f8"},
+  {year:null, decade:2020, make:"Porsche",      model:"718 Cayman GT4 RS",      photo:"gt4-rs"},
+  {year:2010, decade:2010, make:"Porsche",      model:"911 GT3",                photo:"997-gt3-rs", vin:"WP0AC2A93AS783552", desc:"White over black, wrapped in green."},
+  {year:2016, decade:2010, make:"Dodge",        model:"Viper ACR Extreme",      photo:"viper", vin:"1C3BDECZ8GV100112"},
+  {year:null, decade:2010, make:"Aston Martin", model:"DB11",                   photo:"db11"},
+  {year:2022, decade:2020, make:"Bentley",      model:"Continental GT Speed Convertible", photo:"continental-gt-speed", vin:"SCBDT4ZG0NC092574", miles:"4,400"},
+  {year:2010, decade:2010, make:"Porsche",      model:"911 GT3",                photo:"gt3-black", vin:"WP0AC2A96AS783349", desc:"Black."},
+  {year:2019, decade:2010, make:"Mercedes-AMG", model:"S63 Cabriolet",          photo:"s63"},
+  {year:null, decade:1960, make:"Ford",         model:"Mustang Boss 429, Calypso Coral (1 of 6)", photo:"boss-429"},
+  {year:1967, decade:1960, make:"Chevrolet",    model:"Camaro RS/SS",           photo:"camaro"},
+  {year:1967, decade:1960, make:"Chevrolet",    model:"Chevy II Nova",          photo:"nova", vin:"116377W105046"},
+  {year:1982, decade:1980, make:"DeLorean",     model:"DMC-12",                 photo:"delorean", vin:"SCEDT26TXCD011161", miles:"1,500"},
+  {year:null, decade:1970, make:"Ford",         model:"Bronco",                 photo:"bronco"},
+  {year:null, decade:2010, make:"Ferrari",      model:"458 Speciale Aperta",    photo:"458-aperta"},
+  {year:null, decade:2010, make:"Ferrari",      model:"488 Pista",              photo:"488-pista"},
+  {year:2023, decade:2020, make:"Lamborghini",  model:"Huracán STO",            photo:"huracan-sto", vin:"ZHWUA6ZX8PLA21909"},
+  {year:2016, decade:2010, make:"BMW",          model:"M4 GTS",                 photo:"m4-gts"},
+  {year:2008, decade:2000, make:"Bugatti",      vin:"VF9SA25C58M795115", model:"Veyron Mansory Linea Vivere",                 photo:"veyron"},
+  {year:1970, decade:1970, make:"Plymouth",     model:"Superbird",              photo:"superbird"},
+  {year:1969, decade:1960, make:"Ford",         model:"Mustang Boss 429",       photo:"boss429-maroon", vin:"9F02Z171624", desc:"Maroon. Boss 429 engine KK 1598."},
+  {year:1965, decade:1960, make:"Shelby",       model:"GT350",                  photo:"gt350-65", vin:"SFM5S076"},
+  {year:2008, decade:2000, make:"Ford",         model:"Mustang Cobra Jet",      photo:"cobra-jet-08", vin:"FR500CJ048", miles:"18"},
+  {year:2015, decade:2010, make:"McLaren",      model:"P1", vin:"SBM12ABA9FW000XXX", photo:"p1-1", photos:["p1-2","p1-3","p1-4"]},
+  {year:2018, decade:2010, make:"Ferrari",      model:"488 Spider", vin:"ZFF80AMA0J0233066"},
+  {year:2022, decade:2020, make:"Porsche",      model:"Cayenne GTS Coupe", vin:"WP1BG2AYXNDA56062", miles:"7k", photo:"cayenne22-1", photos:["cayenne22-2","cayenne22-3"]},
+  {year:2011, decade:2010, make:"Porsche",      model:"911 Turbo S", vin:"WP0AD2A91BS766148", desc:"Blue."},
+  {year:2008, decade:2000, make:"Porsche",      model:"911 Turbo Cabriolet 6-Speed", vin:"WP0CD29988S788864", desc:"Orange."},
+  {year:2008, decade:2000, make:"Porsche",      model:"911 Turbo Cabriolet 6-Speed", vin:"WP0CD29958S788448", desc:"White."},
+  {year:2008, decade:2000, make:"Porsche",      model:"Cayenne GTS 6-Speed", vin:"WP1AD29P58LA71465"},
+  {year:2022, decade:2020, make:"BMW",          model:"X6 M", vin:"5YMCY0C01N9L85872"},
+  {year:2024, decade:2020, make:"Ford",         model:"F-150 Raptor R", vin:"1FTFW1RJXRFA68133"},
+  {year:1972, decade:1970, make:"Ford",         model:"Bronco Baja"},
+  {year:1973, decade:1970, make:"Ford",         model:"Bronco Baja", vin:"U15GLR80661"}
+].map(c=>({...c,status:"private"}));
+const ALL = LISTINGS.concat(PRIVATE);
+{const sl=t=>String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");const seen={};ALL.forEach(l=>{let id="car-"+sl([l.year,l.make,l.model].filter(Boolean).join(" "));if(seen[id]){seen[id]++;id+="-"+seen[id];}else seen[id]=1;l.id=id;});}
+
+/* ===================================================================== */
+const $=(s,el=document)=>el.querySelector(s), $$=(s,el=document)=>[...el.querySelectorAll(s)];
+$("#yr").textContent=new Date().getFullYear();
+const fmt=n=>"$"+n.toLocaleString("en-US");
+const slug=t=>String(t).toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const isCurrent=l=>["forsale","live","offmarket","soon"].includes(l.status);
+const tagOf=l=>({live:"LIVE ON BAT",forsale:l.newArrival?"NEW ARRIVAL":"FOR SALE",offmarket:"OFF MARKET",soon:"COMING SOON",private:"SOLD"})[l.status]||"SOLD ON BAT";
+const subOf=l=>l.status==="live"?("On Bring a Trailer"+(l.ends?", ends "+l.ends:"")):l.status==="offmarket"?"Not publicly listed. Ask us for details.":l.status==="soon"?"Being prepared for sale. Ask for early details.":(l.price?fmt(l.price):"Inquire");
+/* "Available now": one large feature car, with smaller tiles beside it for other cars, off-market cars and coming-soon cars */
+function availHTML(cur){
+  const withPhoto=cur.filter(l=>l.photo);
+  const f=withPhoto.find(l=>l.status==="live")||withPhoto[0];
+  const rest=cur.filter(l=>l!==f).slice(0,f?2:3);
+  const carTile=l=>`<a class="tile ${l.photo?"photo":""}" href="#${l.id}" ${l.photo?`style="background-image:url('images/${l.photo}.jpg')"`:""}><span class="k">${tagOf(l)}</span><div><h3>${[l.year,l.make,l.model].filter(Boolean).join(" ")}</h3><p>${subOf(l)}</p></div></a>`;
+  const offTile=`<a class="tile" href="#contact" data-topic="Buying a car"><span class="k">OFF MARKET</span><div><h3>Cars that never get listed</h3><p>Some of our inventory is sold quietly. Tell us what you’re after and we’ll show you what we have.</p></div><span class="go">Ask what’s available</span></a>`;
+  const soonTile=`<a class="tile light" href="#contact" data-news><span class="k">COMING SOON</span><div><h3>Hear about new cars first</h3><p>The monthly list covers new arrivals, off-market cars and the cars we’re hunting.</p></div><span class="go">Join the list</span></a>`;
+  const tiles=rest.map(carTile);
+  if(!cur.some(l=>l.status==="offmarket")&&tiles.length<2) tiles.push(offTile);
+  if(tiles.length<2) tiles.push(soonTile);
+  if(!f) return {cls:"avail solo",html:`<div class="side" style="grid-template-columns:repeat(${Math.min(tiles.length,3)},1fr)">${tiles.join("")}</div>`};
+  const img=`images/${f.photo}.jpg`;
+  return {cls:"avail",html:`<a class="feature" href="#${f.id}" style="background-image:url('${img}')"><span class="ph-m" style="background-image:url('${img}')"></span><span class="tag">${tagOf(f)}</span>
+    <div class="cap"><div><div class="yr">${f.year||""}${f.miles?" · "+f.miles.toLocaleString("en-US")+" miles":""}</div><h3>${f.make} ${f.model}</h3><p>${subOf(f)}</p></div><span class="btn">${f.status==="live"?"See the auction":"See the car"}</span></div></a>
+    <div class="side">${tiles.join("")}</div>`};
+}
+function card(l){
+  const live=l.status==="live", fs=l.status==="forsale", priv=l.status==="private";
+  let right;
+  if(live) right=`<span>${l.ends?"Ends "+l.ends:"Bidding open"}</span>`;
+  else if(fs) right=l.price?`<span><b>${fmt(l.price)}</b></span>`:`<span>Inquire</span>`;
+  else if(l.status==="offmarket"||l.status==="soon") right=`<span>Inquire</span>`;
+  else if(priv) right="";
+  else right=l.price?`<span>Sold for <b>${fmt(l.price)}</b></span>`:`<span>Sold</span>`;
+  const ph=l.photo?`<div class="ph" style="background-image:url('images/${l.photo}.jpg')">`:`<div class="ph nophoto">`;
+  const tag=tagOf(l);
+  const sub=l.status==="offmarket"?"Off market":l.status==="soon"?"Coming soon":fs?(l.miles?l.miles.toLocaleString("en-US")+" miles":"Available"):live?"Bring a Trailer":priv?"Private sale":(l.date||"Bring a Trailer");
+  const vinLine=l.vin?`<div class="vin">VIN ${l.vin}</div>`:"";
+  return `<a class="lot" href="#${l.id}">${ph}<span class="tag ${isCurrent(l)?'live':''}">${tag}</span></div>
+    <div class="meta"><div class="yr">${l.year||"&nbsp;"}</div><h3>${l.make} ${l.model}</h3>
+    <div class="row"><span>${sub}</span>${right}</div>${vinLine}${l.url&&(l.status==="sold"||live)?`<span class="bat-link" role="link" tabindex="0" data-href="${l.url}">${live?"Bid on Bring a Trailer":"View the Bring a Trailer auction"} ↗</span>`:""}</div></a>`;
+}
+const makes=[...new Set(ALL.map(l=>l.make))].sort();
+const decades=[...new Set(ALL.map(l=>l.decade))].sort((a,b)=>b-a);
+makes.forEach(m=>$("#f-make").insertAdjacentHTML("beforeend",`<option>${m}</option>`));
+decades.forEach(d=>$("#f-decade").insertAdjacentHTML("beforeend",`<option value="${d}">${d}s</option>`));
+/* Sold page 1 = cars with a photo that are $50k+ or exotic/private sales; everything else goes to page 2 */
+const featuredSold=l=>!!l.photo&&(l.status==="private"||(l.price||0)>=50000);
+const PRIVATE_ORDER=["Bugatti","McLaren P1","Ford GT","Ferrari","Lamborghini","McLaren","Porsche","Aston Martin","Bentley"];
+function soldSort(a,b){
+  const pa=a.status==="private",pb=b.status==="private";
+  if(pa!==pb) return pa?-1:1;
+  if(pa){const ra=PRIVATE_ORDER.findIndex(k=>(a.make+" "+a.model).startsWith(k)),rb=PRIVATE_ORDER.findIndex(k=>(b.make+" "+b.model).startsWith(k));return (ra<0?99:ra)-(rb<0?99:rb);}
+  return (b.price||0)-(a.price||0);
+}
+let state={page:1};
+function renderInv(){
+  const mk=$("#f-make").value, dc=$("#f-decade").value, q=$("#f-q").value.trim().toLowerCase();
+  const filtering=mk||dc||q;
+  const match=l=>(!mk||l.make===mk)&&(!dc||l.decade==dc)&&(!q||[l.year,l.make,l.model].join(" ").toLowerCase().includes(q));
+  const cur=ALL.filter(l=>isCurrent(l)&&match(l));
+  let sold=ALL.filter(l=>!isCurrent(l)&&match(l)).sort(soldSort);
+  const plural=n=>n+(n===1?" car":" cars");
+  /* For sale now: full grid when cars are listed, one slim line when not */
+  const curSec=$("#inv-current-sec");
+  if(cur.length){
+    curSec.hidden=false;
+    if(!filtering&&cur.length<=3){const a=availHTML(cur);$("#inv-current").className=a.cls;$("#inv-current").innerHTML=a.html;}
+    else{$("#inv-current").className="grid";$("#inv-current").innerHTML=cur.map(card).join("");}
+    $("#count-current").textContent=plural(cur.length);
+  } else if(filtering){
+    curSec.hidden=true;
+  } else {
+    curSec.hidden=false;
+    const a=availHTML([]);$("#inv-current").className=a.cls;$("#inv-current").innerHTML=a.html;
+    $("#count-current").textContent="";
+  }
+  /* Sold: page 1 = featured (photo, $50k+ or private), page 2 = the rest */
+  let pager="";
+  const total=sold.length;
+  const p1=sold.filter(featuredSold), p2=sold.filter(l=>!featuredSold(l));
+  if(!filtering&&p2.length){
+    sold=state.page===1?p1:p2;
+    pager=state.page===1
+      ?`<div class="pager"><button type="button" class="btn dark" data-page="2">More sold cars (${p2.length})</button></div>`
+      :`<div class="pager"><button type="button" class="btn dark" data-page="1">Back to featured sales</button></div>`;
+  }
+  $("#inv-grid").innerHTML=(sold.length?sold.map(card).join(""):`<div class="empty"><h3>No cars match.</h3><p class="mute">Try a different search or clear a filter.</p></div>`)+pager;
+  $$("#inv-grid [data-page]").forEach(b=>b.addEventListener("click",()=>{state.page=+b.dataset.page;renderInv();$("#h-sold").scrollIntoView({behavior:"smooth",block:"center"});}));
+  $("#count-sold").textContent=plural(total);
+}
+const reInv=()=>{state.page=1;renderInv();};$("#f-make").addEventListener("change",reInv);$("#f-decade").addEventListener("change",reInv);$("#f-q").addEventListener("input",reInv);
+renderInv();
+const current=ALL.filter(isCurrent);
+/* Home "Sold by Wolf": a hand-picked mix across price points. The 1st and 9th are the large tiles. Edit the ids to change it. */
+const HOME_SOLD=["car-2011-porsche-911-carrera-gts-coupe-6-speed","car-2020-ford-gt-heritage-edition","car-2016-ferrari-f12tdf",
+  "car-2011-porsche-911-turbo-s","car-2025-ford-f-150-raptor-r-hennessey-velociraptor-1000","car-1955-chevrolet-bel-air-convertible",
+  "car-ferrari-458-speciale-aperta","car-2008-bugatti-veyron-mansory-linea-vivere","car-2015-mclaren-p1"];
+$("#home-grid").innerHTML=HOME_SOLD.map(id=>ALL.find(l=>l.id===id)).filter(Boolean).map(l=>`<a href="#${l.id}" style="background-image:url('images/${l.photo}.jpg')"><div class="cap"><div><small>${l.year||""}</small><b>${l.make} ${l.model}</b></div><span>${l.price?fmt(l.price):"Private sale"}</span></div></a>`).join("");
+{const a=availHTML(current);$("#home-avail-grid").className=a.cls;$("#home-avail-grid").innerHTML=a.html;}
+const soldAll=ALL.filter(l=>!isCurrent(l)), batSold=LISTINGS.filter(l=>l.status==="sold").length;
+$("#sold-count").textContent=`Bugatti Veyron, Porsche Carrera GT, Ferrari F12tdf, 458 Speciale Aperta, McLaren P1, and ${soldAll.length} sold cars you can browse here.`;
+$("#bat-count").textContent=SETTINGS.batAuctionCount||batSold;
+document.addEventListener("click",e=>{const n=e.target.closest("[data-news]");if(n){e.preventDefault();const f=$("#news-form input");f.scrollIntoView({behavior:"smooth",block:"center"});f.focus({preventScroll:true});return;}const a=e.target.closest("[data-topic]");if(a)$("#contact-form select[name=topic]").value=a.dataset.topic;});
+
+/* ---------- Vehicle detail page ---------- */
+function renderCar(l){
+  const live=l.status==="live", fs=l.status==="forsale", priv=l.status==="private";
+  const pics=[l.photo,...(l.photos||[])].filter(Boolean);
+  const title=`${l.make} ${l.model}`;
+  let price,pnote;
+  if(live){price=l.price?fmt(l.price):"Live";pnote=(l.price?"Current bid on Bring a Trailer":"Bidding open on Bring a Trailer")+(l.ends?", ends "+l.ends:"");}
+  else if(fs){price=l.price?fmt(l.price):"Inquire";pnote=l.price?"Asking price":"Contact us for pricing";}
+  else if(l.status==="offmarket"){price="Off market";pnote="Not publicly listed. Contact us for details.";}
+  else if(l.status==="soon"){price="Coming soon";pnote="Being prepared for sale";}
+  else if(priv){price="Sold";pnote="Private sale";}
+  else{price=fmt(l.price);pnote="Sold on Bring a Trailer"+(l.date?", "+l.date:"");}
+  const tag=tagOf(l);
+  const specs=[["Year",l.year],["Make",l.make],["Model",l.model],["Miles",l.miles?l.miles.toLocaleString("en-US"):null],["VIN",l.vin],["Status",fs?"For sale":live?"On Bring a Trailer now":l.status==="offmarket"?"Off market":l.status==="soon"?"Coming soon":"Sold"],["Sold",(!fs&&!live&&l.date)?l.date:null]].filter(x=>x[1]);
+  const desc=l.desc||(priv?"Sold privately by Wolf Luxury Vehicles. Looking for one like it? Tell us and we’ll find it."
+    :live?"This car is on Bring a Trailer now. See the full listing, photos and live bidding on Bring a Trailer."
+    :fs?"Contact us for photos, records and an in-person viewing."
+    :"Sold on Bring a Trailer by Wolf Luxury Vehicles as WolfLV. The full listing, photo gallery and bidding history are on Bring a Trailer.");
+  const thumbs=pics.length>1?`<div class="thumbs">${pics.slice(0,11).map((p,i)=>`<button type="button" data-pic="${p}" aria-label="Photo ${i+1}" aria-current="${i===0}" style="background-image:url('images/${p}.jpg')"></button>`).join("")}${pics.length>11?`<button type="button" class="more" data-more>View all ${pics.length}</button>`:""}</div>`:"";
+  const q=encodeURIComponent(`${l.year||""} ${title}`.trim());
+  $("#vdp").innerHTML=`
+    <div class="vdp-media">
+      <div class="big ${pics.length?"":"nophoto"}" id="big" role="img" aria-label="${l.year||""} ${title}" ${pics.length?`style="background-image:url('images/${pics[0]}.jpg')"`:""}></div>
+      ${thumbs}
+    </div>
+    <div class="vdp-main">
+      <div class="box" style="margin-top:0"><h2>Description</h2><p>${desc}</p></div>
+      <div class="box"><h2>Specs</h2><dl class="specs">${specs.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl></div>
+      ${l.options?`<div class="box"><h2>Options</h2><ul>${l.options.map(o=>`<li>${o}</li>`).join("")}</ul></div>`:""}
+    </div>
+    <aside class="infobar">
+      <span class="tag ${isCurrent(l)?"live":""}">${tag}</span>
+      <h1>${title}</h1>
+      <div class="yr">${[l.year,l.miles?l.miles.toLocaleString("en-US")+" miles":null].filter(Boolean).join(" · ")}</div>
+      <div class="price">${price}</div><div class="pnote">${pnote}</div>
+      <div class="acts">
+        ${l.url?`<a class="btn" href="${l.url}" target="_blank" rel="noopener">${live?"Bid on Bring a Trailer":"View on Bring a Trailer"}</a>`:""}
+        <a class="btn ${l.url?"line":""}" href="#contact" data-ask="${(l.year||"")+" "+title}">${isCurrent(l)?"Ask about this car":"Find me one like it"}</a>
+      </div>
+      <div class="small">
+        ${l.vin&&!/X/.test(l.vin.slice(-3))?`<a href="https://www.carfax.com/VehicleHistory/p/Report.cfx?vin=${l.vin}" target="_blank" rel="noopener">Carfax report</a>`:""}
+        <a href="https://www.hagerty.com/valuation-tools" target="_blank" rel="noopener">Hagerty valuation</a>
+      </div>
+    </aside>`;
+  $$("#vdp .thumbs [data-pic]").forEach(b=>b.addEventListener("click",()=>{$("#big").style.backgroundImage=`url('images/${b.dataset.pic}.jpg')`;$$("#vdp .thumbs [data-pic]").forEach(x=>x.setAttribute("aria-current",x===b));}));
+  const more=$("#vdp [data-more]");if(more)more.addEventListener("click",()=>{more.parentElement.innerHTML=pics.map(p=>`<button type="button" data-pic="${p}" style="background-image:url('images/${p}.jpg')"></button>`).join("");});
+  document.title=`${l.year||""} ${title} | Wolf Luxury Vehicles`.trim();
+}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-ask]");if(!a)return;const sel=$("#contact-form select[name=topic]");sel.value="A car in your inventory";const m=$("#contact-form textarea");if(!m.value)m.value="I’m interested in the "+a.dataset.ask.trim()+".";});
+
+/* ---------- Contact details ---------- */
+(function(){
+  const L=$("#info-list");let h=`<li><span>Email</span><a href="mailto:${SETTINGS.email}"><b>${SETTINGS.email}</b></a></li>`;
+  if(SETTINGS.phone){h=`<li><span>Phone</span><a href="tel:${SETTINGS.phone.replace(/[^0-9+]/g,"")}"><b>${SETTINGS.phone}</b></a></li>`+h;const u=$("#util-phone");u.hidden=false;u.href="tel:"+SETTINGS.phone.replace(/[^0-9+]/g,"");u.querySelector("span").textContent=SETTINGS.phone;}
+  if(SETTINGS.address)h+=`<li><span>Address</span><b>${SETTINGS.address}</b><br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(SETTINGS.address)}" target="_blank" rel="noopener">Get directions</a></li>`;
+  h+=`<li><span>Bring a Trailer</span><a href="${SETTINGS.batProfileUrl}" target="_blank" rel="noopener"><b>WolfLV</b></a></li>`;
+  L.innerHTML=h;
+  if(SETTINGS.instagram){const ig=$("#social-ig");ig.hidden=false;ig.href=SETTINGS.instagram;}
+})();
+
+/* ---------- Sell form intent buttons ---------- */
+$$("[data-scroll]").forEach(b=>b.addEventListener("click",()=>{const r=$(`#sell-form input[name=intent][value="${b.dataset.intent}"]`);if(r)r.checked=true;$("#form-sec").scrollIntoView({behavior:"smooth"});}));
+
+async function send(form,kind){
+  const note=form.querySelector(".form-note")||form.parentElement.querySelector(".news-note");
+  const missing=[...form.querySelectorAll("[required]")].filter(i=>!i.value.trim());
+  if(missing.length){note.textContent="Fill in "+missing.map(i=>(i.closest("label")?.childNodes[0].textContent.trim())||"your email").join(", ")+" to continue.";note.classList.add("show");missing[0].focus();return;}
+  if(!SETTINGS.formEndpoint){note.textContent="This form isn't connected yet, so nothing was sent. Email "+SETTINGS.email+" in the meantime.";note.classList.add("show");return;}
+  try{
+    const fd=new FormData(form);
+    fd.append("_subject",{sell:"New sell/consign request",contact:"New website message",news:"New monthly list signup"}[kind]+" - wolfvehicles.com");
+    fd.append("_template","table");fd.append("_captcha","false");fd.append("form",kind);
+    const em=fd.get("email");if(em)fd.append("_replyto",em);
+    const r=await fetch(SETTINGS.formEndpoint,{method:"POST",body:fd,headers:{Accept:"application/json"}});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||String(j.success)!=="true")throw 0;
+    note.textContent=kind==="sell"?"Received. We’ll reply within one business day.":kind==="news"?"You're on the list.":"Received. We'll reply within one business day.";
+    form.reset();
+  }catch(e){note.textContent="That didn't go through. Email "+SETTINGS.email+" and we'll take it from there.";}
+  note.classList.add("show");
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".bat-link");if(b){e.preventDefault();e.stopPropagation();window.open(b.dataset.href,"_blank","noopener");}},true);
+document.addEventListener("keydown",e=>{const b=e.target.closest&&e.target.closest(".bat-link");if(b&&(e.key==="Enter"||e.key===" ")){e.preventDefault();e.stopPropagation();window.open(b.dataset.href,"_blank","noopener");}},true);
+$("#sell-form").addEventListener("submit",e=>{e.preventDefault();send(e.target,"sell")});
+$("#contact-form").addEventListener("submit",e=>{e.preventDefault();send(e.target,"contact")});
+$("#news-form").addEventListener("submit",e=>{e.preventDefault();send(e.target,"news")});
+
+const routes=["home","inventory","sell","buying","services","about","contact","privacy","terms"];
+function route(){
+  let h=location.hash.slice(1), r=routes.includes(h)?h:"home", scrollTo=null;
+  if(h==="consign"){r="sell";scrollTo="consign-sec";}
+  const car=h.startsWith("car-")?ALL.find(l=>l.id===h):null;
+  if(car) r="car";
+  $$(".view").forEach(v=>v.classList.toggle("active",v.id==="v-"+r));
+  $$("nav.main a").forEach(a=>{const on=a.dataset.route===r||(r==="car"&&a.dataset.route==="inventory");if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
+  $("#nav").classList.remove("open");$(".menu-toggle").setAttribute("aria-expanded","false");
+  window.scrollTo(0,0);
+  if(car){renderCar(car);return;}
+  if(scrollTo) setTimeout(()=>{const el=$("#"+scrollTo);if(el)window.scrollTo(0,el.getBoundingClientRect().top+window.scrollY-110);},30);
+  document.title=r==="home"?"Wolf Luxury Vehicles (WolfLV) | Collector Cars and Bring a Trailer Consignment":$("#v-"+r+" h1").textContent+" | Wolf Luxury Vehicles";
+}
+window.addEventListener("hashchange",route);
+$(".menu-toggle").addEventListener("click",()=>{const o=$("#nav").classList.toggle("open");$(".menu-toggle").setAttribute("aria-expanded",o)});
+route();
+</script>
+</body>
+</html>
